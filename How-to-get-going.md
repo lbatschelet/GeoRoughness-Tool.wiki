@@ -52,7 +52,7 @@ Install the required libraries by running the following command in your terminal
 pip install -r requirements.txt
 ```
 
-### 7. Rund the script!
+### 7. Run the script!
 
 Run the script by running the following command in your terminal:
 
