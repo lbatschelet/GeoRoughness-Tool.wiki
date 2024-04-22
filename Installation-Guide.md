@@ -6,7 +6,7 @@ Welcome to the installation guide for the DEM Roughness Calculator. This page wi
 
 Before installing the DEM Roughness Calculator, ensure you meet the following requirements:
 
-- **Python**: You need Python version 3.12 or higher installed on your computer. You can download Python from the [official Python website](https://www.python.org/downloads/).
+- **Python**: You need Python version 3.12 or higher installed on your computer. You can download Python from the [official Python website](https://www.python.org/downloads/). On Windows systems: Ensure to check the box that says "Add Python 3.12 to PATH" at the beginning of the installation process.
 - **pip**: Ensure that pip (Python's package installer) is installed with Python. This usually comes by default with Python installations, but you can verify by running `pip --version` in your command line or terminal.
 
 ## Step-by-Step Installation
