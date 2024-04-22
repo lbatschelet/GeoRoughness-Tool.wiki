@@ -33,4 +33,4 @@ This page provides detailed explanations of the parameters used in the DEM Rough
 - All parameters should be chosen based on the specific requirements and context of the analysis.
 - Improper configuration of parameters can lead to misleading results, hence understanding the geographical and data-specific nuances is crucial.
 
-For more details on how these parameters interact and affect the roughness calculation, refer to the [Roughness Calculation Explained](https://github.com/lbatschelet/dem-roughness-calculator/wiki/Roughness-Calculation-Explained) page.
+For more details on how these parameters interact and affect the roughness calculation, refer to the [Roughness Calculation Explained](#) page.
