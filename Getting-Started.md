@@ -17,7 +17,7 @@ Before you begin, ensure that your system meets the following requirements:
 <details>
 <summary>Windows</summary>
 
-### Windows
+#### Windows
 
 1. **Install Python**:
    - Visit the [official Python website](https://www.python.org/downloads/).
@@ -48,7 +48,7 @@ Before you begin, ensure that your system meets the following requirements:
 <details>
 <summary>macOS</summary>
 
-### macOS
+#### macOS
 
 1. **Install Python**:
    - You can install Python using Homebrew (a package manager for macOS). If you do not have Homebrew installed, you can install it by pasting the following command in a Terminal window:
@@ -82,7 +82,7 @@ Before you begin, ensure that your system meets the following requirements:
 <details>
 <summary>Linux</summary>
 
-### Linux
+#### Linux
 
 1. **Install Python**:
    - Most Linux distributions come with Python pre-installed. If not, you can install it using your distribution’s package manager. For Ubuntu, use:
