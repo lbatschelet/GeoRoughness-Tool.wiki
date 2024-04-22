@@ -19,11 +19,8 @@ To begin using the DEM Roughness Calculator, please visit the [Getting Started](
 - [Getting Started](#)
 - [Parameter Explanation](#)
 - [Roughness Calculation Explained](#)
-- [Advanced Usage](#)
-- [FAQs](#)
 - [Troubleshooting](#)
 - [Contributing](#)
-- [Changelog and Updates](#)
 - [Contact and Support](#)
 
 ## Contributions
