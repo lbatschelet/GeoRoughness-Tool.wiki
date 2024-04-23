@@ -124,7 +124,7 @@ To start the graphical user interface, simply run:
 For those who prefer working in a command-line environment, the CLI provides a robust solution. Here’s how to use it:
 
 ```bash
-demcli --input_path "path/to/input.tif" --output_dir "path/to/output" --window_size 1.0 --band_number 1 --high_value_threshold 1.0 --categorical_thresholds 0.1 0.2 0.3
+demcli --input_path "path/to/input.tif" --output_dir "path/to/output" --window_size 1.0 --band_number 1 --high_value_threshold 1.0 --category_thresholds 0.1, 0.2, 0.3
 ```
 Only the input and output paths must be declared. All other parameters are optional and set to default values if omitted.
 
@@ -145,13 +145,13 @@ To perform your first roughness calculation:
 ## Updating the Software
 To update the DEM Roughness Calculator to the latest version when released, use:
 ```bash
-pip install --upgrade dem-roughness-calculator
+pip3 install --upgrade dem-roughness-calculator
 ```
 
 ## Uninstalling the Software
 If you need to uninstall the DEM Roughness Calculator, execute:
 ```bash
-pip uninstall dem-roughness-calculator
+pip3 uninstall dem-roughness-calculator
 ```
 
 ## Troubleshooting
