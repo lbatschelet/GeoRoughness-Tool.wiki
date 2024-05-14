@@ -52,3 +52,63 @@ When using the DEM Roughness Calculator, consider the following:
 - Ensure the DEM is of high quality and the elevation values are accurate.
 - Adjust the window size according to the scale of the features of interest.
 - Interpret the results in the context of the specific landscape and project goals.
+
+
+# Quality and Threshold Calculation Explained
+
+This section provides a comprehensive explanation of the algorithms and mathematical principles behind the quality assessment and threshold optimization in our software. Understanding these principles is vital for interpreting the results accurately and making informed decisions based on these metrics.
+
+## Quality Calculation
+
+The `calculate_quality` function evaluates the accuracy of categorization performed by automated systems against a manually categorized dataset. This function is essential for verifying the reliability of automated data processing methods.
+
+### Algorithm Overview
+
+1. **Data Validation and Filtering**: The method begins by ensuring that the input data arrays are not empty and do not contain designated `NO_DATA_VALUE` values, which indicate missing or irrelevant data.
+
+2. **Categorization of Calculated Data**: Raw calculated data values are categorized into discrete classes defined by the provided `thresholds`. This categorization uses the `np.digitize` function, which assigns each data point to a category based on these thresholds.
+
+3. **Quality Scoring**: The method calculates the discrepancy between each pair of manual and calculated categorical values. The score for each pair is determined using an exponential decay function based on the absolute difference, emphasizing larger errors more heavily.
+
+### Mathematical Formulation
+
+The quality score is computed as:
+
+$$ \text{score} = e^{-\text{difference}} $$
+
+Where:
+- **difference** = Absolute difference between manual and calculated categories.
+
+### Practical Considerations
+
+- Ensure input data arrays are properly preprocessed to remove `NO_DATA_VALUE`.
+- Choose appropriate thresholds that reflect meaningful categorizations relevant to your analysis.
+
+## Threshold Optimization
+
+The `calculate_optimized_thresholds` method computes thresholds that are used to categorize raw data values into meaningful categories.
+
+### Algorithm Overview
+
+1. **Initial Data Setup**: Validates and filters out `NO_DATA_VALUE` from the data, ensuring only relevant data points are processed.
+
+2. **Category Value Collection**: Aggregates data points into their respective categories based on the manual categorizations provided.
+
+3. **Threshold Calculation**: Uses statistical percentiles (95th for the current category and 5th for the next category) to define thresholds that best separate these categories.
+
+4. **Interpolation for Missing Data**: Applies interpolation to estimate thresholds for categories missing data, using adjacent known thresholds to ensure continuity.
+
+### Mathematical Formulation
+
+Thresholds are determined using the formula:
+
+$$ \text{threshold}_{i} = \frac{\text{95th percentile of category } i + \text{5th percentile of category } (i+1)}{2} $$
+
+### Practical Considerations
+
+- The number of categories (`number_of_categories`) must be correctly specified to match the diversity of the data.
+- Handle data with missing categories carefully to ensure thresholds are calculated consistently.
+
+## Conclusion
+
+Understanding these algorithms allows users to effectively tailor the software to their specific needs, ensuring accurate categorization and meaningful quality assessments. By carefully setting parameters like thresholds and understanding the impact of window size and data quality, users can achieve reliable and interpretable results.
