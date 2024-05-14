@@ -108,7 +108,3 @@ $$ \text{threshold}_{i} = \frac{\text{95th percentile of category } i + \text{5t
 
 - The number of categories (`number_of_categories`) must be correctly specified to match the diversity of the data.
 - Handle data with missing categories carefully to ensure thresholds are calculated consistently.
-
-## Conclusion
-
-Understanding these algorithms allows users to effectively tailor the software to their specific needs, ensuring accurate categorization and meaningful quality assessments. By carefully setting parameters like thresholds and understanding the impact of window size and data quality, users can achieve reliable and interpretable results.
