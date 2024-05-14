@@ -16,12 +16,12 @@ The primary purpose of this tool is to assist geoscientists, environmental resea
 To begin using the DEM Roughness Calculator, please visit the [Getting Started](#) section to set up the software on your system and a quick introduction on how to use the software.
 
 ## Navigation
-- [Getting Started](#)
-- [Parameter Explanation](#)
+- [Getting Started](../wikis/getting-started)
+- [Parameter Explanation](..)
 - [Roughness Calculation Explained](#)
 - [Troubleshooting](#)
 - [Contributing](#)
-- [Contact and Support](#)
+- [[Contact and Support]]
 
 ## Contributions
 This project thrives on your feedback and contributions. Whether it's feature suggestions, bug reports, or contributions to the code, all forms of collaboration are welcome. Please check our [Contributing](#) page for more information on how to get involved.
