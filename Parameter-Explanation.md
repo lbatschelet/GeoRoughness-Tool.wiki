@@ -2,35 +2,69 @@
 
 This page provides detailed explanations of the parameters used in the DEM Roughness Calculator. Understanding these parameters is crucial for correctly setting up the calculations and interpreting the results.
 
-## Input TIFF Path
-- **Description**: Specifies the file path to the input GeoTIFF file that contains the DEM data.
-- **Usage**: Directly affects which DEM file is processed for roughness calculation.
-
-## Output Directory
-- **Description**: The directory where the processed GeoTIFF files will be saved if specified.
-- **Usage**: Optional. If not specified, the user will have the option to save the processed file after previewing the results in the GUI.
 
 ## Window Size (meters)
-- **Description**: Sets the square cell size of the grid within which the roughness is calculated.
-- **Default Value**: 1.0 meter.
-- **Usage**: Affects the scale of the analysis; larger windows encompass more variability and may result in higher roughness values. Suitable window size depends on the scale and resolution of the DEM and the geographical context.
+**Description**:  
+Defines the size of the square grid cell used for calculating roughness. This impacts the scale of the analysis, with larger windows capturing more terrain variation.
 
-## Band Number
-- **Description**: The specific band of the GeoTIFF to be processed. Most DEMs are single-band, but multi-band files require specification.
-- **Default Value**: 1 (first band).
-- **Usage**: Necessary for processing the correct band in multi-band DEMs.
+**Default Value**:  
+`1.0 meter`
 
-## High Value Threshold
-- **Description**: Sets a threshold for filtering out anomalously high values which are often considered as noise.
-- **Default Value**: 1.0.
-- **Usage**: Essential for maintaining data integrity by eliminating errors or outliers that can skew roughness calculations. Adjusting this value may be necessary based on the terrain and the noise characteristics of the DEM.
+**Usage**:  
+Adjust based on the scale and resolution of your DEM. Larger windows are suitable for broader analyses, while smaller windows provide detailed roughness variations.
+
+**Example**:  
+- Use `0.5` to get a real world resolution of 0.5 meter of the output pixel
+- Use `200` to get a real world resolution of 200 meter of the output pixel
+
+---
 
 ## Categorical Thresholds
-- **Description**: Comma-separated values that define thresholds for categorizing the roughness into discrete levels.
-- **Usage**: Allows for the classification of roughness into categories such as 'low', 'medium', 'high', which can be useful for visualization and further analysis. The specific thresholds should be chosen based on the distribution of roughness values and the analytical needs.
+**Description**:  
+Comma-separated values defining thresholds for categorizing roughness into discrete levels. Note the creation of a category `0`below the lowest threshold.
 
-## Additional Notes
-- All parameters should be chosen based on the specific requirements and context of the analysis.
-- Improper configuration of parameters can lead to misleading results, hence understanding the geographical and data-specific nuances is crucial.
+**Usage**:  
+Creates numbered categories separated by the specified thresholds.
+
+**Example**:  
+To categorize roughness into four categories:
+- Set thresholds to `"0.01, 0.2, 0.35"`
+  - **Category 0**: Values below `0.01`
+  - **Category 1**: Values between `0.01` and `0.2`
+  - **Category 2**: Values between `0.2` and `0.035`
+  - **Category 3**: Values above `0.035`
+
+---
+
+## Band Number
+**Description**:  
+Specifies the band of a multi-band GeoTIFF to process. Most DEMs are single-band, but multi-band files require specifying the band.
+
+**Default Value**:  
+`1 (first band)`
+
+**Usage**:  
+Crucial for multi-band DEMs to ensure the correct band is processed.
+
+**Example**:  
+- **Single-band DEM**: Default to `1`
+- **Multi-band DEM with slope in second band**: Set to `2`
+
+---
+
+## High Value Threshold
+**Description**:  
+Sets a threshold to filter out anomalously high values, often considered noise. This helps maintain data integrity by excluding outliers.
+
+**Default Value**:  
+`10.0`
+
+**Usage**:  
+Useful when DEMs contain noise or artifacts. Adjust based on terrain characteristics and data quality.
+
+**Example**:  
+Filter high-value anomalies with a threshold of `50.0` to remove extreme border values.
+
+---
 
 For more details on how these parameters interact and affect the roughness calculation, refer to the [Roughness Calculation Explained](#) page.
