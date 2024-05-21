@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_dark.png?raw=true">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_Light.png?raw=true">
-  <img alt="Shows an illustrated sun in light mode and a moon with stars in dark mode." src="https://user-images.githubusercontent.com/25423296/163456779-a8556205-d0a5-45e2-ac17-42d089e3c3f8.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_Light.png">
+  <img alt="GeoRoughness Tool Logo" src="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_dark.png">
 </picture>
 
 # Welcome to the GeoRoughness Tool Wiki
