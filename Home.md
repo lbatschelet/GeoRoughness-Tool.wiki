@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_Light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_dark.png?raw=true">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/lbatschelet/GeoRoughness-Tool/blob/main/.github/resources/GeoRoughness_Banner_Light.png?raw=true">
 </picture>
 
 # Welcome to the GeoRoughness Tool Wiki
