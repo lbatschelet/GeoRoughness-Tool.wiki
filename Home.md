@@ -13,7 +13,7 @@ The primary purpose of this tool is to assist geoscientists, environmental resea
 - **Customizable Output**: Save the roughness data to GeoTIFF format at your discretion after reviewing the results in the GUI.
 
 ## Getting Started
-To begin using the DEM Roughness Calculator, please visit the [Getting Started](#) section to set up the software on your system and a quick introduction on how to use the software.
+To begin using the DEM Roughness Calculator, please visit the [[Getting Started]] section to set up the software on your system and a quick introduction on how to use the software.
 
 ## Navigation
 - [[Getting Started]]
