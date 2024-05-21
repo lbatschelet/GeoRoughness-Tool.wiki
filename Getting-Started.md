@@ -120,7 +120,7 @@ To start the graphical user interface, simply run:
 For those who prefer working in a command-line environment, the CLI provides a robust solution. Here’s how to use it:
 
 ```bash
-demcli --input_path "path/to/input.tif" --output_dir "path/to/output" --window_size 1.0 --band_number 1 --high_value_threshold 1.0 --category_thresholds 0.1, 0.2, 0.3
+georough --input_path "path/to/input.tif" --output_dir "path/to/output" --window_size 1.0 --band_number 1 --high_value_threshold 1.0 --category_thresholds 0.1, 0.2, 0.3
 ```
 Only the input and output paths must be declared. All other parameters are optional and set to default values if omitted. For more details visit [[Parameters Explained]]
 
