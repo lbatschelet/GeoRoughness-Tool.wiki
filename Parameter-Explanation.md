@@ -1,7 +1,4 @@
-# Parameter Explanation
-
 This page provides detailed explanations of the parameters used in the DEM Roughness Calculator. Understanding these parameters is crucial for correctly setting up the calculations and interpreting the results.
-
 
 ## Window Size (meters)
 **Description**:  
