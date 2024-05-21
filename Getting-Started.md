@@ -151,4 +151,4 @@ pip3 uninstall geo-roughness-tool
 ```
 
 ## Troubleshooting
-If you run into any issues during the installation or running of the DEM Roughness Calculator, please refer to the [[Troubleshooting]] section of the wiki. If your issue is not listed there, do not hesitate to contact support or [submit an issue](../../issues).
+If you run into any issues during the installation or running of the DEM Roughness Calculator, please refer to the [[Troubleshooting]] section of the wiki. If your issue is not listed there, do not hesitate to contact support or [submit an issue](../issues).
