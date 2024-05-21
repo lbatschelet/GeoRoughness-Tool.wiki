@@ -1,5 +1,11 @@
 This page provides a detailed explanation of the mathematical principles used in the GeoRoughness Tool to determine the roughness of a Digital Elevation Model (DEM) and the optimization of categorization thresholds. Understanding these principles is crucial for interpreting the results accurately and making informed decisions based on the roughness metrics.
 
+Jump to:
+
+- [Roughness Calculation(#Roughness-Calculation)
+- [Threshold Quality Calculation](#Quality-Calculation)
+- [Threshold Optimization](#Threshold-Optimization)
+
 ## Roughness Calculation
 
 ### Definition of Roughness
