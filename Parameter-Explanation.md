@@ -28,7 +28,7 @@ Creates numbered categories separated by the specified thresholds.
 
 **Example**:  
 To categorize roughness into four categories:
-- Set thresholds to `"0.01, 0.2, 0.35"`
+- Set thresholds to `0.01, 0.2, 0.35`
   - **Category 0**: Values below `0.01`
   - **Category 1**: Values between `0.01` and `0.2`
   - **Category 2**: Values between `0.2` and `0.035`
