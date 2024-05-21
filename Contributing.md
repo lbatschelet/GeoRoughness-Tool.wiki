@@ -5,7 +5,7 @@ Welcome to the contributing guide for the DEM Roughness Calculator. We appreciat
 ## Getting Started
 
 ### 1. Set Up Your Environment
-- Fork the [repository on GitHub](https://github.com/lbatschelet/dem-roughness-calculator) to your account.
+- Fork the [repository on GitHub](../) to your account.
 - Clone your fork locally:
   ```bash
   git clone https://github.com/your-username/dem-roughness-calculator.git
