@@ -1,5 +1,5 @@
-[[/.github%2Fresources%2FGeoRoughness_Banner_dark.png#gh-dark-mode-only | dark mode]]
-[[/.github%2Fresources%2FGeoRoughness_Banner_light.png#gh-light-mode-only | light mode]]
+[[/.github%2Fresources%2FGeoRoughness_Banner_dark.png#gh-dark-mode-only|dark mode]]
+[[/.github%2Fresources%2FGeoRoughness_Banner_light.png#gh-light-mode-only|light mode]]
 
 # Welcome to the GeoRoughness Tool Wiki
 
