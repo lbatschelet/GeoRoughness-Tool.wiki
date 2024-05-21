@@ -1,6 +1,4 @@
-# Troubleshooting
-
-Welcome to the troubleshooting page for the DEM Roughness Calculator. Here, you'll find common issues that users might encounter while installing or using the software, along with steps to resolve them. If your problem is not listed here, please consider reaching out via the [GitHub issues page](https://github.com/lbatschelet/dem-roughness-calculator/issues) for further assistance.
+Welcome to the troubleshooting page for the GeoRoughness Tool. Here, you'll find common issues that users might encounter while installing or using the software, along with steps to resolve them. If your problem is not listed here, please consider reaching out via the [GitHub issues page](../issues) for further assistance.
 
 ## Installation Issues
 
@@ -21,11 +19,11 @@ Welcome to the troubleshooting page for the DEM Roughness Calculator. Here, you'
 - Try running the install command with elevated privileges:
   - On Windows, open Command Prompt as Administrator and run:
     ```bash
-    pip install dem-roughness-calculator
+    pip install geo-roughness-tool
     ```
   - On macOS or Linux, prepend the command with `sudo`:
     ```bash
-    sudo pip install dem-roughness-calculator
+    sudo pip install geo-roughness-tool
     ```
 
 ## Runtime Issues
@@ -33,7 +31,7 @@ Welcome to the troubleshooting page for the DEM Roughness Calculator. Here, you'
 ### "ImportError" or "Module Not Found"
 
 **Symptoms:**
-- Errors when trying to launch the GUI or CLI that include messages like "No module named 'roughness_calculator'" or specific messages about failing to import a module.
+- Errors when trying to launch the GUI or CLI that include messages like "No module named 'geo-roughness-tool'" or specific messages about failing to import a module.
 
 **Solution:**
 - Ensure that the package was installed in the Python environment you are currently using. Sometimes, multiple Python installations can lead to confusion about where the package was installed.
@@ -42,7 +40,7 @@ Welcome to the troubleshooting page for the DEM Roughness Calculator. Here, you'
 ### GUI Does Not Start
 
 **Symptoms:**
-- Running `demgui` does nothing, or errors out without opening a window.
+- Running `georough` does nothing, or errors out without opening a window.
 
 **Solution:**
 - Make sure that all dependencies, especially those related to graphical interface elements (like Tkinter), are correctly installed. Tkinter should come with standard Python installations, but it might be missing in some minimal or custom Python environments.
@@ -69,4 +67,4 @@ Welcome to the troubleshooting page for the DEM Roughness Calculator. Here, you'
 
 ## Further Assistance
 
-If the steps listed here do not resolve your issues, or if you encounter a different problem, please document the issue with as much detail as possible and post it on our [GitHub issues page](https://github.com/lbatschelet/dem-roughness-calculator/issues). Include error messages, screenshots, and steps leading up to the issue to help us resolve it more quickly.
+If the steps listed here do not resolve your issues, or if you encounter a different problem, please document the issue with as much detail as possible and post it on our [GitHub issues page](../issues). Include error messages, screenshots, and steps leading up to the issue to help us resolve it more quickly.
