@@ -21,7 +21,7 @@ Adjust based on the scale and resolution of your DEM. Larger windows are suitabl
 
 ## Categorical Thresholds
 **Description**:  
-Comma-separated values defining thresholds for categorizing roughness into discrete levels. Note the creation of a category `0`below the lowest threshold.
+Comma-separated values defining thresholds for categorizing roughness into discrete levels. Note the creation of a category `0` below the lowest threshold.
 
 **Usage**:  
 Creates numbered categories separated by the specified thresholds.
