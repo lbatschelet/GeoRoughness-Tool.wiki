@@ -60,7 +60,7 @@ Sets a threshold to filter out anomalously high values, often considered noise. 
 Useful when DEMs contain noise or artifacts. Adjust based on terrain characteristics and data quality.
 
 **Example**:  
-Filter high-value anomalies with a threshold of `50.0` to remove extreme border values.
+Filter high-value anomalies with a threshold of `50.0` to allow for higher roughness values.
 
 ---
 
