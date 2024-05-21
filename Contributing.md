@@ -1,6 +1,6 @@
-# Contributing to DEM Roughness Calculator
+# Contributing to GeoRoughness Tool
 
-Welcome to the contributing guide for the DEM Roughness Calculator. We appreciate your interest in helping to improve the software. Whether you're fixing bugs, adding new features, or improving documentation, your contribution is valuable. Here’s how you can contribute:
+Welcome to the contributing guide for the GeoRoughness Tool. We appreciate your interest in helping to improve the software. Whether you're fixing bugs, adding new features, or improving documentation, your contribution is valuable. Here’s how you can contribute:
 
 ## Getting Started
 
@@ -8,9 +8,9 @@ Welcome to the contributing guide for the DEM Roughness Calculator. We appreciat
 - Fork the [repository on GitHub](../) to your account.
 - Clone your fork locally:
   ```bash
-  git clone https://github.com/your-username/dem-roughness-calculator.git
+  git clone https://github.com/your-username/GeoRoughness-Tool.git
   ```
-- Set up a virtual environment within the cloned directory:
+- (Optional) Set up a virtual environment within the cloned directory:
   ```bash
   python -m venv venv
   source venv/bin/activate  # On Windows use `venv\Scripts\activate`
@@ -21,7 +21,7 @@ Welcome to the contributing guide for the DEM Roughness Calculator. We appreciat
   ```
 
 ### 2. Choose a Task
-- Take a look at the [issues](https://github.com/lbatschelet/dem-roughness-calculator/issues) labeled "help wanted" or "good first issue". These are great starting points for your contributions.
+- Take a look at the [issues](../issues) labeled "help wanted" or "good first issue". These are great starting points for your contributions.
 
 ## Making Changes
 
@@ -48,4 +48,4 @@ We aim to foster an inclusive and friendly environment for everyone. By particip
 
 If you have questions or need help, feel free to reach out on the community channels or directly through issues if it relates to a bug or enhancement.
 
-Thank you for contributing to the DEM Roughness Calculator!
+Thank you for contributing to the GeoRoughness Tool!
