@@ -3,9 +3,6 @@
 ## Overview
 The GeoRoughness Tool is a powerful tool designed to analyze Digital Elevation Models (DEMs) by calculating the surface roughness within specified window sizes. This software provides both a graphical user interface (GUI) and a command-line interface (CLI), making it accessible for users with different preferences and technical expertise.
 
-## Purpose
-The primary purpose of this tool is to assist geoscientists, environmental researchers, and GIS professionals in quantifying terrain roughness, which can be crucial for studies related to geomorphology, hydrology, and land management. By calculating the standard deviation of elevation within a window, the software quantifies the variation in terrain elevation, which is a key indicator of surface roughness.
-
 ## Key Features
 - **GUI and CLI**: Choose between a user-friendly GUI or a more scriptable CLI for your analysis needs.
 - **Flexible Parameter Settings**: Customize your calculations with parameters like window size, band number, high value thresholds, and categorical thresholds.
