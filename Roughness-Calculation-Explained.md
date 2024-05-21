@@ -2,7 +2,7 @@ This page provides a detailed explanation of the mathematical principles used in
 
 Jump to:
 
-- [Roughness Calculation(#Roughness-Calculation)
+- [Roughness Calculation](#Roughness-Calculation)
 - [Threshold Quality Calculation](#Quality-Calculation)
 - [Threshold Optimization](#Threshold-Optimization)
 
