@@ -1,23 +1,19 @@
 # Installation Guide
 
-Welcome to the installation guide for the DEM Roughness Calculator. This page will walk you through the steps required to install and set up the software on your system. The DEM Roughness Calculator supports Windows, macOS, and Linux operating systems.
+Welcome to the installation guide for the GeoRoughness Tool. This page will walk you through the steps required to install and set up the software on your system. The GeoRoughness Tool supports Windows, macOS, and Linux operating systems.
 
-## Installation Guide for DEM Roughness Calculator
-
-This guide provides detailed steps for installing the DEM Roughness Calculator on Windows, macOS, and Linux systems. Please follow the instructions specific to your operating system.
-
-### Prerequisites
+## Prerequisites
 
 Before you begin, ensure that your system meets the following requirements:
 - **Python 3.12 or later**: The software is built to run with Python 3.12 and above.
 - **pip**: Python's package installer, used to install the DEM Roughness Calculator.
 
-### Step-by-Step Installation
+## Step-by-Step Installation
 
 <details>
 <summary>Windows</summary>
 
-#### Windows
+### Windows
 
 1. **Install Python**:
    - Visit the [official Python website](https://www.python.org/downloads/).
@@ -28,27 +24,27 @@ Before you begin, ensure that your system meets the following requirements:
 2. **Verify Installation**:
    - Open Command Prompt and type:
      ```
-     python --version
+     python3 --version
      ```
      This should display the Python version installed.
    - Check pip is installed:
      ```
-     pip --version
+     pip3 --version
      ```
 
-3. **Install DEM Roughness Calculator**:
+3. **Install GeoRoughness Tool**:
    - In the Command Prompt, run:
      ```
-     pip install dem-roughness-calculator
+     pip3 install geo-roughness-tool
      ```
-     This command downloads and installs the DEM Roughness Calculator along with its dependencies. If you encounter any permission issues, try  running the Command Prompt as Administrator on Windows.
+     This command downloads and installs the GeoRoughness Tool along with its dependencies. If you encounter any permission issues, try  running the Command Prompt as Administrator on Windows.
 
 </details>
 
 <details>
 <summary>macOS</summary>
 
-#### macOS
+### macOS
 
 1. **Install Python**:
    - You can install Python using Homebrew (a package manager for macOS). If you do not have Homebrew installed, you can install it by pasting the following command in a Terminal window:
@@ -71,18 +67,18 @@ Before you begin, ensure that your system meets the following requirements:
      pip3 --version
      ```
 
-3. **Install DEM Roughness Calculator**:
+3. **Install GeoRoughness Tool**:
    - In the Terminal, run:
      ```
-     pip3 install dem-roughness-calculator
+     pip3 install geo-roughness-tool
      ```
-     This command downloads and installs the DEM Roughness Calculator along with its dependencies. If you encounter any permission issues, try adding `sudo` before the command.
+     This command downloads and installs the GeoRoughness Tool along with its dependencies. If you encounter any permission issues, try adding `sudo` before the command.
 </details>
 
 <details>
 <summary>Linux</summary>
 
-#### Linux
+### Linux
 
 1. **Install Python**:
    - Most Linux distributions come with Python pre-installed. If not, you can install it using your distribution’s package manager. For Ubuntu, use:
@@ -101,12 +97,12 @@ Before you begin, ensure that your system meets the following requirements:
      pip3 --version
      ```
 
-3. **Install DEM Roughness Calculator**:
+3. **Install GeoRoughness Tool**:
    - Use pip to install:
      ```
-     pip3 install dem-roughness-calculator
+     pip3 install geo-roughness-tool
      ```
-     This command downloads and installs the DEM Roughness Calculator along with its dependencies. If you encounter any permission issues, try adding `sudo` before the command.
+     This command downloads and installs the GeoRoughness Tool along with its dependencies. If you encounter any permission issues, try adding `sudo` before the command.
 </details>
 
 ## Running the Software
@@ -115,9 +111,9 @@ Before you begin, ensure that your system meets the following requirements:
 
 To start the graphical user interface, simply run:
   ```bash
-  demgui
+  georough
   ```
-  This command launches the GUI where you can interactively load DEM files, set parameters, and view the roughness calculations.
+  This command launches the GUI where you can interactively load DEM files, set parameters, and view the roughness calculations. The GUI version also allows to use more tools, like the use of training data to calculate optimized thresholds.
 
 ### CLI Application
 
@@ -126,7 +122,7 @@ For those who prefer working in a command-line environment, the CLI provides a r
 ```bash
 demcli --input_path "path/to/input.tif" --output_dir "path/to/output" --window_size 1.0 --band_number 1 --high_value_threshold 1.0 --category_thresholds 0.1, 0.2, 0.3
 ```
-Only the input and output paths must be declared. All other parameters are optional and set to default values if omitted.
+Only the input and output paths must be declared. All other parameters are optional and set to default values if omitted. For more details visit [[Parameters Explained]]
 
 ## First Calculation
 
@@ -139,20 +135,20 @@ To perform your first roughness calculation:
 ## Next Steps
 
 - Viewing Results: Learn how to view and interpret the output from your roughness calculations.
-- Advanced Features: Explore more advanced features of the DEM Roughness Calculator, such as adjusting thresholds and using different band numbers for analysis.
+- Advanced Features: Explore more advanced features of the GeoRoughness Tool, such as adjusting thresholds and using different band numbers for analysis.
 
 
 ## Updating the Software
-To update the DEM Roughness Calculator to the latest version when released, use:
+To update the GeoRoughness Tool to the latest version when released, use:
 ```bash
-pip3 install --upgrade dem-roughness-calculator
+pip3 install --upgrade geo-roughness-tool
 ```
 
 ## Uninstalling the Software
-If you need to uninstall the DEM Roughness Calculator, execute:
+If you need to uninstall the GeoRoughness Tool, execute:
 ```bash
-pip3 uninstall dem-roughness-calculator
+pip3 uninstall geo-roughness-tool
 ```
 
 ## Troubleshooting
-If you run into any issues during the installation or running of the DEM Roughness Calculator, please refer to the [Troubleshooting](#) section of the wiki. If your issue is not listed there, do not hesitate to contact support or submit an issue on the GitHub repository.
+If you run into any issues during the installation or running of the DEM Roughness Calculator, please refer to the [[Troubleshooting]] section of the wiki. If your issue is not listed there, do not hesitate to contact support or [submit an issue](../../issues).
