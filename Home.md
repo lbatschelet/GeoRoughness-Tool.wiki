@@ -1,7 +1,7 @@
-# Welcome to the DEM Roughness Calculator Wiki
+# Welcome to the GeoRoughness Tool Wiki
 
 ## Overview
-The DEM Roughness Calculator is a powerful tool designed to analyze Digital Elevation Models (DEMs) by calculating the surface roughness within specified window sizes. This software provides both a graphical user interface (GUI) and a command-line interface (CLI), making it accessible for users with different preferences and technical expertise.
+The GeoRoughness Tool is a powerful tool designed to analyze Digital Elevation Models (DEMs) by calculating the surface roughness within specified window sizes. This software provides both a graphical user interface (GUI) and a command-line interface (CLI), making it accessible for users with different preferences and technical expertise.
 
 ## Purpose
 The primary purpose of this tool is to assist geoscientists, environmental researchers, and GIS professionals in quantifying terrain roughness, which can be crucial for studies related to geomorphology, hydrology, and land management. By calculating the standard deviation of elevation within a window, the software quantifies the variation in terrain elevation, which is a key indicator of surface roughness.
@@ -29,4 +29,4 @@ This project thrives on your feedback and contributions. Whether it's feature su
 ## Support
 If you encounter any problems or have questions not covered by the FAQs or other documentation, please visit our [Contact and Support](#) page for information on how to reach us.
 
-Thank you for using the DEM Roughness Calculator, and we look forward to seeing the incredible work you'll achieve with this tool!
+Thank you for using the GeoRoughness Tool, and we look forward to seeing the incredible work you'll achieve with this tool!
