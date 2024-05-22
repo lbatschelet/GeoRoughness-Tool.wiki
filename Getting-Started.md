@@ -1,5 +1,3 @@
-# Installation Guide
-
 Welcome to the installation guide for the GeoRoughness Tool. This page will walk you through the steps required to install and set up the software on your system. The GeoRoughness Tool supports Windows, macOS, and Linux operating systems.
 
 ## Prerequisites
@@ -153,7 +151,7 @@ The CLI tool supports the following additional parameters:
 - **`--high_value_threshold`:** Threshold to filter out high roughness values that can be calculated at the borders of the DEM.
     - Default is `10.0`.
     - Accepts a float value.
-    - Example: `--high_value_threshold 50.0` to filter out values above 1000.
+    - Example: `--high_value_threshold 50.0` to filter out values above 50.
 
 For information about the parameters and their usage, visit [[Parameter Explanation]]
 
