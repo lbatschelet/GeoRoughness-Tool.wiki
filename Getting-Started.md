@@ -105,38 +105,59 @@ Before you begin, ensure that your system meets the following requirements:
      This command downloads and installs the GeoRoughness Tool along with its dependencies. If you encounter any permission issues, try adding `sudo` before the command.
 </details>
 
+---
+
 ## Running the Software
 
-### Graphical User Interface (GUI) Version
-
-To start the graphical user interface, simply run:
+To start the programm, simply run:
   ```bash
   georough
   ```
   This command launches the GUI where you can interactively load DEM files, set parameters, and view the roughness calculations. The GUI version also allows to use more tools, like the use of training data to calculate optimized thresholds.
 
+---
+
 ### CLI Application
 
-For those who prefer working in a command-line environment, the CLI provides a robust solution. Here’s how to use it:
+> [!NOTE]
+> **Command Line Interface (CLI)**
+> 
+> The CLI version is not maintained anymore. It should still support basic roughness calculations, but for newer
+> features and optimizations, please use the GUI version.
+
+This package also provides a basic command line interface (CLI) for batch processing of DEM files.
+
+To use the CLI tool, run the following command in your terminal:
 
 ```bash
-georough --input_path "path/to/input.tif" --output_dir "path/to/output" --window_size 1.0 --band_number 1 --high_value_threshold 1.0 --category_thresholds 0.1, 0.2, 0.3
+georough --input_path "path/to/input.tif" --output_dir "path/to/output"
 ```
-Only the input and output paths must be declared. All other parameters are optional and set to default values if omitted. For more details visit [[Parameters Explained]]
 
-## First Calculation
+#### Additional Parameters
 
-To perform your first roughness calculation:
+The CLI tool supports the following additional parameters:
 
-1. Prepare a GeoTIFF file - Ensure you have a GeoTIFF file ready for processing.
-2. Choose your parameters - Depending on your mode (GUI or CLI), set the necessary parameters such as window size, band number, high value threshold, and categorical thresholds.
-3. Run the analysis - Execute the analysis to calculate the roughness. In GUI mode, follow the prompts in the interface. In CLI mode, include the parameters in your command.
+- **`--window_size`:** The size of the window in meters for calculating roughness.
+  - Default is `1.0` meter.
+  - Accepts float values.
+  - Example: `--window_size 2.5` for a 2.5-meter window.
+- **`--categorical_thresholds`:** Set of thresholds to categorize the roughness data.
+  - Default is `None`.
+  - Accepts a list of float values separated by commas.
+  - Example: `--categorical_thresholds 0.01,0.1,0.3` for thresholds at 0.01, 0.1, and 0.3.
+  - Creates a category `0` for values below the first threshold, `1` for values between the first and second threshold, and so on.
+- **`--band_number`:** The specific band of the DEM to process. Only applicable for multi-band DEMs.
+  - Default is `1`.
+  - Accepts integer values.
+  - Example: `--band_number 2` for the second band.
+- **`--high_value_threshold`:** Threshold to filter out high roughness values that can be calculated at the borders of the DEM.
+    - Default is `10.0`.
+    - Accepts a float value.
+    - Example: `--high_value_threshold 50.0` to filter out values above 1000.
 
-## Next Steps
+For information about the parameters and their usage, visit [[Parameters Explained]]
 
-- Viewing Results: Learn how to view and interpret the output from your roughness calculations.
-- Advanced Features: Explore more advanced features of the GeoRoughness Tool, such as adjusting thresholds and using different band numbers for analysis.
-
+---
 
 ## Updating the Software
 To update the GeoRoughness Tool to the latest version when released, use:
