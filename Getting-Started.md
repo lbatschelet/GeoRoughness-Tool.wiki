@@ -155,7 +155,7 @@ The CLI tool supports the following additional parameters:
     - Accepts a float value.
     - Example: `--high_value_threshold 50.0` to filter out values above 1000.
 
-For information about the parameters and their usage, visit [[Parameters Explained]]
+For information about the parameters and their usage, visit [[Parameter Explanation]]
 
 ---
 
